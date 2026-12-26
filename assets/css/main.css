@@ -1298,6 +1298,27 @@ section,
   border: 0;
 }
 
+@media (max-width: 767.98px) {
+  .home-tabs {
+    column-gap: 8px;
+    margin-inline: 0;
+  }
+
+  .home-tabs > .nav-item {
+    flex: 1 1 120px;
+    min-width: 120px;
+    text-align: center;
+  }
+
+  .features .home-tabs .nav-link {
+    padding-inline: 8px;
+  }
+
+  .features .home-tabs .nav-link h4 {
+    font-size: clamp(1rem, 3.8vw, 1.125rem);
+  }
+}
+
 .features .nav-link {
   color: var(--heading-color);
   padding: 15px 0;
