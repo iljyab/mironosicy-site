@@ -2656,10 +2656,14 @@ section,
 /*--------------------------------------------------------------
 # Contact Section
 --------------------------------------------------------------*/
-.contact .info-item {
-  background-color: var(--surface-color);
-  padding: 20px 0 30px 0;
-  box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.1);
+.contact .info-item > i {
+  width: 60px;
+  height: 60px;
+  flex: 0 0 60px;
+  border-radius: 50%;
+  box-sizing: border-box;
+  color: #806344 !important;
+  border-color: #806344 !important;
 }
 
 .contact .info-item i {
@@ -3057,3 +3061,109 @@ section,
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
   transform: none;
 }
+
+.features .tab-content h3.schedule-day::after {
+  display: none;
+}
+
+.features .tab-content h3.schedule-day {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.ornament-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 8px 0;
+  color: #806344;
+  font-size: 12px;
+}
+
+.ornament-divider::before,
+.ornament-divider::after {
+  content: "";
+  width: 40px;
+  height: 1px;
+  background-color: currentColor;
+  opacity: 0.5;
+}
+
+#schedule-tab-2 .schedule-time {
+  width: 160px;
+  min-width: 160px;
+  flex: 0 0 160px;
+  padding-right: 15px;
+  white-space: nowrap;
+}
+
+.schedule-entry.highlight .schedule-time,
+.schedule-entry.highlight .schedule-title {
+  color: #806344;
+  font-weight: 600;
+}
+
+.contact .info-item {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.contact .info-item > i {
+  width: 60px;
+  height: 60px;
+  flex: 0 0 60px;
+  border-radius: 50%;
+  box-sizing: border-box;
+}
+
+.contact .info-item > p {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  text-align: left;
+}
+
+a {
+  color: #AD873D;
+}
+
+a:hover {
+  color: #AD873D;
+}
+
+@media (min-width: 576px) and (max-width: 991.98px) {
+  .contact .info-item.contact-social {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+
+  .contact .info-item.contact-social > p {
+    text-align: center;
+    font-size: 15px;
+  }
+}
+
+.diamond-marker::before {
+  content: "◆";
+  color: #806344;
+  font-size: 0.65em;
+  margin-right: 10px;
+  vertical-align: 0.1em;
+}
+
+.page-title {
+  padding: 120px 0 30px;
+}
+
+.page-title h1 {
+  margin-bottom: 0;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.person-details > p {
+  margin-bottom: 12px;
+}
+

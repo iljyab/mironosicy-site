@@ -49,16 +49,15 @@
         <h3 class="sitename">Мироносицкий</h3><span>монастырь</span>
       </a>
 
+    
       <nav id="navmenu" class="navmenu">
         <ul>
 <li><a href="index.html#hero" class="active">Главная</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="index.html#services">Богослужения</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="blog.html">Blog</a></li>
-          <li class="dropdown"><a href="#"><span>Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+         <li class="dropdown"><a href="#constructions"><span>О Монастыре</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
             <ul>
-              <li><a href="#">Dropdown 1</a></li>
+  			    <li><a href="priests.html">Священноначалие и духовенство</a></li>
+            <li><a href="excursion.html">Краткая экскурсия</a></li>
+              <li><a href="documents.html">Документы</a></li>
               <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
                 <ul>
                   <li><a href="#">Deep Dropdown 1</a></li>
@@ -72,8 +71,10 @@
               <li><a href="#">Dropdown 3</a></li>
               <li><a href="#">Dropdown 4</a></li>
             </ul>
-          </li>
-          <li><a href="contact.html">Contact</a></li>
+          </li>          
+          <li><a href="index.html#services">Богослужения</a></li>         
+                    
+          <li><a href="index.html#contacts">Контакты</a></li>
         </ul>
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
@@ -140,8 +141,8 @@
                 <div class="col-xl-7 d-flex align-items-center">
                   <div class="card-body">
                     <h4 class="card-title">
-					<a href="gallery.html" class="stretched-link">Духовенство</a></h4>
-                    <p>Правящий архиерей, настоятельница и клир</p>
+					<a href="priests.html" class="stretched-link">Священноначалие и духовенство</a></h4>
+                    <p>Информация о правящем архиерее, настоятельнице и клире</p>
                   </div>
                 </div>
               </div>
@@ -172,8 +173,8 @@
                 </div>
                 <div class="col-xl-7 d-flex align-items-center">
                   <div class="card-body">
-                    <h4 class="card-title">Святыни</h4>
-                    <p>Храмы монастыря и почитаемые святыни</p>
+                    	<h4 class="card-title"><a href="excursion.html" class="stretched-link"></a>Эксурсия</a></h4>
+				    <p>Небольшой рассказ о монастыре</p>
                   </div>
                 </div>
               </div>
@@ -222,96 +223,286 @@
      <!-- Расписание богослужений -->
     <section id="services" class="services section light-background">		
       <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Расписание богослужений</h2>
-        <p>Монастырь открыт <span class="highlight">ежедневно с 8:00 до 17:00.</span></p>
-		<p>Храм открыт только во время богослужений.<br> <br>Вне богослужений требы можно подать <span class="highlight">в церковной лавке</span><br><span class="smaller">после выхода из ворот поверните направо, желтое здание с вывеской "Лавка"</span></p>
-      </div><!-- End Section Title -->
+      <!-- Section Title -->
+<div class="container section-title pb-3" data-aos="fade-up">
 
-   <div class="container">
-  <div class="row gy-4">
+  <h2>Расписание богослужений</h2>
 
-    <div class="col-12" data-aos="fade-up" data-aos-delay="100">
-      <div class="service-item schedule-card position-relative">
-        <h3 class="schedule-day">Пятница</h3>
-        <div class="schedule-entry">
-          <time class="schedule-time" datetime="00:00">17:00</time>
+  <p>Монастырь открыт <span class="highlight">ежедневно с 8:00 до 17:00.</span></p>
 
-          <div class="schedule-title">
-            Всенощное бдение
+  <p>
+    Храм открыт только во время богослужений.<div class="ornament-divider" aria-hidden="true">◆</div>
+    Вне богослужений требы можно подать
+    <span class="highlight">в церковной лавке с 9:00 до 15:00</span><br>
+    <span class="smaller">после выхода из ворот поверните направо, желтое здание с вывеской "Лавка"</span>
+  </p>
+
+</div><!-- End Section Title -->
+
+
+<div class="container features">
+
+  <!-- Tab Navigation -->
+  <ul class="nav nav-tabs row g-2 d-flex"
+      data-aos="fade-up"
+      data-aos-delay="100"
+      role="tablist">
+
+    <li class="nav-item col-3" role="presentation">
+      <a class="nav-link active show"
+         id="schedule-tab"
+         data-bs-toggle="tab"
+         data-bs-target="#schedule-tab-1"
+         aria-controls="schedule-tab-1"
+         aria-selected="true"
+         role="tab">
+        <h4>Расписание</h4>
+      </a>
+    </li>
+
+    <li class="nav-item col-3" role="presentation">
+      <a class="nav-link"
+         id="feasts-tab"
+         data-bs-toggle="tab"
+         data-bs-target="#schedule-tab-2"
+         aria-controls="schedule-tab-2"
+         aria-selected="false"
+         role="tab">
+        <h4>Престольные праздники</h4>
+      </a>
+    </li>
+
+  </ul><!-- End Tab Navigation -->
+
+
+  <div class="tab-content mt-4">
+
+    <!-- TAB 1: Расписание -->
+    <div class="tab-pane fade active show"
+         id="schedule-tab-1"
+         aria-labelledby="schedule-tab"
+         role="tabpanel">
+
+      <div class="row gy-4">
+
+        <!-- Пятница -->
+        <div class="col-12" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-item schedule-card position-relative">
+
+            <h3 class="schedule-day">Пятница</h3>
+
+            <div class="schedule-entry">
+              <time class="schedule-time" datetime="17:00">17:00</time>
+              <div class="schedule-title">
+                Всенощное бдение
+              </div>
+            </div>
+
           </div>
-        </div>
+        </div><!-- End Service Item -->
+
+
+        <!-- Суббота -->
+        <div class="col-12" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-item schedule-card position-relative">
+
+            <h3 class="schedule-day">Суббота</h3>
+
+            <div class="schedule-entry">
+              <time class="schedule-time" datetime="08:00">08:00</time>
+              <div class="schedule-title">
+                Литургия
+              </div>
+            </div>
+
+            <div class="schedule-entry">
+              <time class="schedule-time" datetime="10:30">10:30</time>
+              <div class="schedule-title">
+                Панихида
+              </div>
+            </div>
+
+            <br>
+
+            <div class="schedule-entry">
+              <time class="schedule-time" datetime="17:00">17:00</time>
+              <div class="schedule-title">
+                Всенощное бдение
+              </div>
+            </div>
+
+          </div>
+        </div><!-- End Service Item -->
+
+
+        <!-- Воскресенье -->
+        <div class="col-12" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-item schedule-card position-relative">
+
+            <h3 class="schedule-day">Воскресенье</h3>
+
+            <div class="schedule-entry">
+              <time class="schedule-time" datetime="08:00">08:00</time>
+              <div class="schedule-title">
+                Литургия
+              </div>
+            </div>
+
+            <div class="schedule-entry">
+              <time class="schedule-time" datetime="10:30">10:30</time>
+              <div class="schedule-title">
+                Молебен
+              </div>
+            </div>
+
+          </div>
+        </div><!-- End Service Item -->
+
+
+        <!-- Великие и двунадесятые праздники -->
+        <div class="col-12" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-item schedule-card position-relative">
+
+            <h3 class="schedule-day">
+              Великие и двунадесятые праздники
+            </h3>
+
+            <div class="schedule-entry">
+              <time class="schedule-time" datetime="17:00">17:00</time>
+              <div class="schedule-title">
+                Всенощное бдение (накануне)
+              </div>
+            </div>
+
+            <div class="schedule-entry">
+              <time class="schedule-time" datetime="08:00">08:00</time>
+              <div class="schedule-title">
+                Молебен
+              </div>
+            </div>
+
+          </div>
+        </div><!-- End Service Item -->
+
       </div>
-    </div><!-- End Service Item -->
-	
-	<div class="col-12" data-aos="fade-up" data-aos-delay="100">
-      <div class="service-item schedule-card position-relative">
-         <h3 class="schedule-day">Суббота</h3>
-        <div class="schedule-entry">
-          <time class="schedule-time" datetime="00:00">08:00</time>
-          <div class="schedule-title">
-            Литургия
-          </div>
-        </div>		
-        <div class="schedule-entry">
-          <time class="schedule-time" datetime="00:00">10:30</time>
-          <div class="schedule-title">
-            Панихида
-          </div>
-        </div>      
-	  <br>
-	   <div class="schedule-entry">
-          <time class="schedule-time" datetime="00:00">17:00</time>
-          <div class="schedule-title">
-            Всенощное бдение
-          </div>
-        </div>
-	</div>
-    </div><!-- End Service Item -->
-	
-	<div class="col-12" data-aos="fade-up" data-aos-delay="100">
-      <div class="service-item schedule-card position-relative">
-         <h3 class="schedule-day">Воскресенье</h3>
-        <div class="schedule-entry">
-          <time class="schedule-time" datetime="00:00">08:00</time>
-          <div class="schedule-title">
-            Литургия
-          </div>
-        </div>		
-        <div class="schedule-entry">
-          <time class="schedule-time" datetime="00:00">10:30</time>
-          <div class="schedule-title">
-            Молебен
-          </div>
-        </div>      	  	   
-	</div>
-    </div><!-- End Service Item -->
+
+    </div><!-- End Tab 1 -->
 
 
-     <div class="col-12" data-aos="fade-up" data-aos-delay="100">
-      <div class="service-item schedule-card position-relative">
-         <h3 class="schedule-day">Великие и двунадесятые праздники</h3>
-        <div class="schedule-entry">
-          <time class="schedule-time" datetime="00:00">17:00</time>
-          <div class="schedule-title">
-            Всенощное бдение (накануне)
-          </div>
-        </div>		
-        <div class="schedule-entry">
-          <time class="schedule-time" datetime="00:00">08:00</time>
-          <div class="schedule-title">
-            Молебен
-          </div>
-        </div>      	  	   
-	</div>
-    </div><!-- End Service Item -->
+    <!-- TAB 2: Престольные праздники -->
+    <div class="tab-pane fade"
+         id="schedule-tab-2"
+         aria-labelledby="feasts-tab"
+         role="tabpanel">
+
+      <div class="row gy-4">
+
+          <div class="row gy-4">
+
+        <!-- Пятница -->
+        <div class="col-12" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-item schedule-card position-relative">
+            
+
+            <div class="schedule-entry">
+              <time class="schedule-time">20 января</time>
+              <div class="schedule-title">
+                Собор Предтечи и Крестителя Господня Иоанна
+              </div>
+            </div>
+
+<div class="schedule-entry">
+  <time class="schedule-time" datetime="03-09">9 марта</time>
+  <div class="schedule-title">
+    Первое и второе обретение главы Иоанна Предтечи
   </div>
 </div>
+
+<div class="schedule-entry highlight">
+  <time class="schedule-time" datetime="05-14">14 мая</time>
+  <div class="schedule-title">
+    Царевококшайская (Мироносицкая) икона Божией Матери
+    (явление чудотворного образа в 1647 году)
+  </div>
+</div>
+
+<div class="schedule-entry">
+  <time class="schedule-time" datetime="06-03">3 июня</time>
+  <div class="schedule-title">
+    Владимирская икона Божией Матери
+  </div>
+</div>
+
+<div class="schedule-entry">
+  <time class="schedule-time" datetime="06-07">7 июня</time>
+  <div class="schedule-title">
+    Обретение главы Иоанна Предтечи
+  </div>
+</div>
+
+<div class="schedule-entry">
+  <time class="schedule-time" datetime="07-06">6 июля</time>
+  <div class="schedule-title">
+    Владимирская икона Божией Матери
+  </div>
+</div>
+
+<div class="schedule-entry">
+  <time class="schedule-time" datetime="07-07">7 июля</time>
+  <div class="schedule-title">
+    Рождество честного славного Пророка и Предтечи и Крестителя Господня Иоанна
+  </div>
+</div>
+
+<div class="schedule-entry">
+  <time class="schedule-time" datetime="09-08">8 сентября</time>
+  <div class="schedule-title">
+    Владимирская икона Божией Матери (начало ежегодного крестного хода)
+  </div>
+</div>
+
+<div class="schedule-entry">
+  <time class="schedule-time" datetime="09-11">11 сентября</time>
+  <div class="schedule-title">
+    Усекновение главы Иоанна Предтечи
+  </div>
+</div>
+
+<div class="schedule-entry">
+  <time class="schedule-time" datetime="09-19">19 сентября</time>
+  <div class="schedule-title">
+    Воспоминание чуда Архистратига Михаила, бывшее в Хонех, и прославление новомучеников Марийских
+  </div>
+</div>
+
+<div class="schedule-entry">
+  <time class="schedule-time" datetime="09-24">24 сентября</time>
+  <div class="schedule-title">
+    Указ царя Алексея Михайловича о построении Мироносицкой пустыни (1649 г.)
+  </div>
+</div>
+
+<div class="schedule-entry">
+  <time class="schedule-time" datetime="11-21">21 ноября</time>
+  <div class="schedule-title">
+    Собор Архистратига Михаила и прочих Небесных Сил бесплотных
+  </div>
+</div>
+          </div>
+        </div><!-- End Service Item -->
+
+      </div>
+
+    </div><!-- End Tab 2 -->
+
+  </div><!-- End Tab Content -->
+
+</div><!-- End Container -->
     </section><!-- /Services Section -->
 
   
     <!-- Контакты Section -->
-    <section id="features" class="features section">
+    <section id="contacts" class="features section">
 
       <div class="container">
 
@@ -333,102 +524,112 @@
         <div class="tab-content" data-aos="fade-up" data-aos-delay="200">
 
   <div class="tab-pane fade active show" id="features-tab-1" role="tabpanel">
-    <div class="row g-3">
+    <!-- Контактные плашки -->
+<div class="row g-3 mb-4 contact">
 
-<!-- Первая фотография -->
-      <div class="col-6">
-        <img src="assets/img/map1.jpg" alt="" class="img-fluid w-100">
-      </div>
+  <!-- Адрес -->
+  <div class="col-12 col-sm-6">
+    <div class="info-item d-flex justify-content-center align-items-center gap-3 h-100"
+         data-aos="fade-up"
+         data-aos-delay="100">
 
-      <!-- Вторая фотография -->
-      <div class="col-6">
-        <img src="assets/img/map2.jpg" alt="" class="img-fluid w-100">
-      </div>
-
-      <!-- Текст под фотографиями -->
-      <div class="col-12">
-        <p>
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit,
-          sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-        </p>
-      </div>
+      <i class="bi bi-geo-alt flex-shrink-0"></i>
+      <p class="mb-0">425224, Россия, респ. Марий Эл, Медведевский р-н, село Ежово, ул. Комсомольская, д. 2</p>
 
     </div>
+  </div>
+
+  <!-- Телефон -->
+<div class="col-12 col-sm-6">
+    <div class="info-item d-flex justify-content-center align-items-center gap-3 h-100"
+         data-aos="fade-up"
+         data-aos-delay="100">
+
+      <i class="bi bi-telephone flex-shrink-0"></i>
+      <p class="mb-0">+7 (937) 116-45-24 (инокиня Вера, звонить с 9:00 до 16:00)</p>
+
+    </div>
+  </div>
+
+  <!-- Email -->
+<div class="col-12 col-sm-4">
+    <a href="mailto:mir.mon94@mail.ru"
+       class="info-item d-flex justify-content-center align-items-center gap-3 h-100 text-decoration-none">
+
+      <i class="bi bi-envelope flex-shrink-0"></i>
+      <p class="mb-0">mir.mon94@mail.ru</p>
+
+    </a>
+  </div>
+
+  <!-- Telegram -->
+<div class="col-12 col-sm-4">
+    <a href="https://t.me/mironosicy_ezhovo"
+       target="_blank"
+       rel="noopener"
+       class="info-item d-flex justify-content-center align-items-center gap-3 h-100 text-decoration-none">
+
+      <i class="bi bi-telegram flex-shrink-0"></i>
+      <p class="mb-0">Мы в Telegram</p>
+
+    </a>
+  </div>
+
+  <!-- MAX -->
+<div class="col-12 col-sm-4">
+    <a href="https://max.ru/u/f9LHodD0cOJ-QGnNULCh3DqvygvW-7qQdGko-1t0Lu30-UELDRNksl9iiyE"
+       target="_blank"
+       rel="noopener"
+       class="info-item d-flex justify-content-center align-items-center gap-3 h-100 text-decoration-none">
+
+      <i class="bi bi-chat-dots flex-shrink-0"></i>
+      <p class="mb-0">Мы в MAX</p>
+
+    </a>
+  </div>
+
+</div><!-- End Contact Items -->
+
+<p  class="diamond-marker">Точка на Яндекс.Картах:<a  target="_blank"
+       rel="noopener"
+       class="text-decoration-none" href="https://yandex.ru/maps/-/CXt5zIkP">https://yandex.ru/maps/-/CXt5zIkP</a>      
+ </p>
+<p class="diamond-marker">Как добраться на машине: из Йошкар-Олы — по трассе Р-176 на северо-восток (в сторону Сернура), примерно через 15 км  - на светофоре указатель на монастырь.</p>
+<p  class="diamond-marker">Остановки поблизости: «Ежово» (около 350 м), «Поворот на Ежово» (около 1,5 км) </p>
+
+<!-- Фотографии -->
+<div class="row g-3">
+  <div class="col-12 col-md-6">
+    <img src="assets/img/map1.jpg" alt="Схема проезда"
+         class="img-fluid w-100">
+  </div>
+
+  <div class="col-12 col-md-6">
+    <img src="assets/img/map2.jpg" alt="Схема территории"
+         class="img-fluid w-100">
+  </div>
+
+</div><!-- End Photos -->
+  
   </div><!-- End tab content item -->
 
 </div>
 
-          <div class="tab-pane fade" id="features-tab-2" role="tabpanel">
-            <div class="row">
-              <div class="col-lg-6 order-2 order-lg-1 mt-3 mt-lg-0 d-flex flex-column justify-content-center">
-                <h3>Neque exercitationem debitis</h3>
-                <p class="fst-italic">
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
-                  magna aliqua.
-                </p>
-                <ul>
-                  <li><i class="bi bi-check2-all"></i> <span>Ullamco laboris nisi ut aliquip ex ea commodo consequat.</span></li>
-                  <li><i class="bi bi-check2-all"></i> <span>Duis aute irure dolor in reprehenderit in voluptate velit.</span></li>
-                  <li><i class="bi bi-check2-all"></i> <span>Provident mollitia neque rerum asperiores dolores quos qui a. Ipsum neque dolor voluptate nisi sed.</span></li>
-                  <li><i class="bi bi-check2-all"></i> <span>Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate trideta storacalaperda mastiro dolore eu fugiat nulla pariatur.</span></li>
-                </ul>
-              </div>
-              <div class="col-lg-6 order-1 order-lg-2 text-center">
-                <img src="assets/img/features-2.jpg" alt="" class="img-fluid">
-              </div>
-            </div>
-          </div><!-- End tab content item -->
+ <div class="tab-pane fade" id="features-tab-2" role="tabpanel">
 
-          <div class="tab-pane fade" id="features-tab-3" role="tabpanel">
-            <div class="row">
-              <div class="col-lg-6 order-2 order-lg-1 mt-3 mt-lg-0 d-flex flex-column justify-content-center">
-                <h3>Voluptatibus commodi accusamu</h3>
-                <ul>
-                  <li><i class="bi bi-check2-all"></i> <span>Ullamco laboris nisi ut aliquip ex ea commodo consequat.</span></li>
-                  <li><i class="bi bi-check2-all"></i> <span>Duis aute irure dolor in reprehenderit in voluptate velit.</span></li>
-                  <li><i class="bi bi-check2-all"></i> <span>Provident mollitia neque rerum asperiores dolores quos qui a. Ipsum neque dolor voluptate nisi sed.</span></li>
-                </ul>
-                <p class="fst-italic">
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
-                  magna aliqua.
-                </p>
-              </div>
-              <div class="col-lg-6 order-1 order-lg-2 text-center">
-                <img src="assets/img/features-3.jpg" alt="" class="img-fluid">
-              </div>
-            </div>
-          </div><!-- End tab content item -->
+  <p class="diamond-marker">Экскурсии возможны по предварительной записи. <br>Телефон: +7 (937) 116-45-24, инокиня Вера. Звонить с 9:00 до 16:00.</p>
 
-          <div class="tab-pane fade" id="features-tab-4" role="tabpanel">
-            <div class="row">
-              <div class="col-lg-6 order-2 order-lg-1 mt-3 mt-lg-0 d-flex flex-column justify-content-center">
-                <h3>Omnis fugiat ea explicabo sunt</h3>
-                <p class="fst-italic">
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
-                  magna aliqua.
-                </p>
-                <ul>
-                  <li><i class="bi bi-check2-all"></i> <span>Ullamco laboris nisi ut aliquip ex ea commodo consequat.</span></li>
-                  <li><i class="bi bi-check2-all"></i> <span>Duis aute irure dolor in reprehenderit in voluptate velit.</span></li>
-                  <li><i class="bi bi-check2-all"></i> <span>Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate trideta storacalaperda mastiro dolore eu fugiat nulla pariatur.</span></li>
-                </ul>
-              </div>
-              <div class="col-lg-6 order-1 order-lg-2 text-center">
-                <img src="assets/img/features-4.jpg" alt="" class="img-fluid">
-              </div>
-            </div>
-          </div><!-- End tab content item -->
+  <p class="diamond-marker">Для иногородних посетителей в составе экскурсий возможна организация питания.</p>
 
-        </div>
+  <p class="diamond-marker">На территории монастыря нет гостиниц и кафе — пожалуйста, учитывайте это при планировании поездки.</p>
 
-      </div>
-
-    </section><!-- /Features Section -->
+</div><!-- End tab content item -->
+</section><!-- /Features Section -->
 
  
  <!-- Get Started Section -->
     <section id="get-started" class="get-started section">
-
+		
       <div class="container">
 
         <div class="row justify-content-between gy-4">
