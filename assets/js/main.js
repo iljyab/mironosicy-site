@@ -52,7 +52,7 @@
   document.querySelectorAll('.navmenu .toggle-dropdown').forEach(navmenu => {
     navmenu.addEventListener('click', function(e) {
       e.preventDefault();
-      this.parentNode.classList.toggle('active');
+      this.parentNode.classList.toggle('dropdown-open');
       this.parentNode.nextElementSibling.classList.toggle('dropdown-active');
       e.stopImmediatePropagation();
     });
@@ -167,22 +167,3 @@
   new PureCounter();
 
 })();
-
-function updateActiveMenu() {
-  if (!document.getElementById('hero')) return;
-
-  const hash = window.location.hash || '#hero';
-  const links = document.querySelectorAll('.navmenu a');
-
-  const activeLink = Array.from(links).find(
-    link => link.hash === hash
-  );
-
-  if (!activeLink) return;
-
-  links.forEach(link => link.classList.remove('active'));
-  activeLink.classList.add('active');
-}
-
-window.addEventListener('DOMContentLoaded', updateActiveMenu);
-window.addEventListener('hashchange', updateActiveMenu);
