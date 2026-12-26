@@ -3226,3 +3226,12 @@ a {
 .ornament-divider-hero::after {
   width: 80px;
 }
+
+.ornament-divider-big {  
+  font-size: 16px;
+}
+
+.ornament-divider-big::before,
+.ornament-divider-big::after {
+  width: 80px;
+}
