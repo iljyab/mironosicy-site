@@ -34,6 +34,23 @@
   const path = location.pathname.endsWith('/') ? location.pathname + 'index.html' : location.pathname;
   const pageLinks = links.filter(link => link.origin === location.origin && link.pathname === path);
 
+  document.addEventListener('DOMContentLoaded', () => {
+    const heroNav = document.querySelector('.hero-nav');
+    if (!heroNav) return;
+
+    const topLevelLinks = menu.querySelectorAll(':scope > ul > li > a[href]:not([href="#"])');
+    for (const link of topLevelLinks) {
+      const isSamePage = pageLinks.includes(link);
+      if (isSamePage && link.hash === '#hero') continue;
+
+      const heroLink = document.createElement('a');
+      heroLink.className = 'hero-nav-link';
+      heroLink.href = isSamePage && link.hash ? link.hash : link.getAttribute('href');
+      heroLink.textContent = link.textContent.trim();
+      heroNav.append(heroLink);
+    }
+  });
+
   function updateActiveMenu() {
     const hash = location.hash || '#hero';
     const current = pageLinks.find(link => link.hash === hash) || pageLinks.find(link => !link.hash);
