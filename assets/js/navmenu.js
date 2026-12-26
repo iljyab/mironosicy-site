@@ -1,22 +1,32 @@
 (() => {
-  const menu = document.getElementById('navmenu');
-  menu.innerHTML = `
-    <ul>
-      <li><a href="index.html#hero">Главная</a></li>
-      <li class="dropdown">
-        <a href="index.html#constructions"><span>О Монастыре</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+  const header = document.getElementById('header');
+  header.className = 'header d-flex align-items-center fixed-top';
+  header.innerHTML = `
+    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+      <div class="navbar-brand">
+        <h3 class="sitename">Мироносицкий</h3><span>монастырь</span>
+      </div>
+
+      <nav id="navmenu" class="navmenu" aria-label="Основное меню">
         <ul>
-          <li><a href="priests.html">Священноначалие и духовенство</a></li>
-          <li><a href="excursion.html">Краткая экскурсия</a></li>
-          <li><a href="documents.html">Документы</a></li>         
+          <li><a href="index.html#hero">Главная</a></li>
+          <li class="dropdown">
+            <a href="index.html#constructions"><span>О Монастыре</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="priests.html">Священноначалие и духовенство</a></li>
+              <li><a href="excursion.html">Краткая экскурсия</a></li>
+              <li><a href="documents.html">Документы</a></li>
+            </ul>
+          </li>
+          <li><a href="index.html#services">Богослужения</a></li>
+          <li><a href="index.html#contacts">Контакты</a></li>
         </ul>
-      </li>
-      <li><a href="index.html#services">Богослужения</a></li>
-      <li><a href="index.html#contacts">Контакты</a></li>
-    </ul>
-    <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+    </div>
   `;
 
+  const menu = header.querySelector('#navmenu');
   const links = Array.from(menu.querySelectorAll('a[href]:not([href="#"])'));
   const path = location.pathname.endsWith('/') ? location.pathname + 'index.html' : location.pathname;
   const pageLinks = links.filter(link => link.origin === location.origin && link.pathname === path);
