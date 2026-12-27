@@ -196,16 +196,26 @@ h2 {
 }
 
 .header .navbar-brand {
+  --brand-mark-space: 58px;
+  --brand-cross-x: 46px;
+  --brand-mark-gap: 24px;
+  --brand-title-size: 22px;
+  --brand-line-top: calc(10px + var(--brand-title-size) * 1.2);
   position: relative;
   display: inline-block;
-  font-family: Raleway, Arial, sans-serif;
-  font-weight: 700;
   font-size: 20px;
   text-transform: uppercase;
   line-height: 1;
   color: var(--heading-color);
-  padding: 5px 0;
+  padding: 7px 0 3px var(--brand-mark-space);
   margin-right: 1rem;
+}
+
+.header .sitename {
+  margin: 0;
+  font-size: var(--brand-title-size);
+  line-height: 1.2;
+  transform: translateY(2px);
 }
 
 .header .navbar-brand span {
@@ -213,7 +223,7 @@ h2 {
   position: relative;
   font-size: 12px;
   letter-spacing: 4.2px;
-  text-align: right;
+  text-align: left;
   margin-top: 10px;
 }
 
@@ -224,27 +234,54 @@ h2 {
 
 .header .navbar-brand::after {
   position: absolute;
-  top: 0;
-  right: -10px;
+  top: 8px;
+  left: var(--brand-cross-x);
   content: "";
   width: 1px;
-  height: 60px;
+  height: 52px;
   background: #ffffffb3;
 }
 
 .header .navbar-brand::before {
   position: absolute;
-  top: 40px;
-  right: -30px;
+  top: var(--brand-line-top);
+  left: 0;
   content: "";
-  width: 270px;
+  width: 100%;
   height: 1px;
   background: #ffffffb3;
+}
+
+.header .header-mark {
+  position: absolute;
+  left: calc(var(--brand-cross-x) - var(--brand-mark-gap));
+  top: calc(var(--brand-line-top) - 48px);
+  transform: translateX(-50%);
+}
+
+.scrolled .header .header-mark {
+  filter: brightness(0.6);
 }
 
 .scrolled .header .navbar-brand::before,
 .scrolled .header .navbar-brand::after {
   background: var(--heading-color);
+}
+
+@media (max-width: 399px) {
+  .header .navbar-brand {
+    --brand-mark-space: 49px;
+    --brand-cross-x: 39px;
+    --brand-mark-gap: 20px;
+    --brand-title-size: clamp(15px, 4.65vw, 18px);
+    margin-right: 8px;
+  }
+
+  .header .header-mark {
+    top: calc(var(--brand-line-top) - 42px);
+    width: 38px;
+    height: 38px;
+  }
 }
 /*--------------------------------------------------------------
 # Navigation Menu
@@ -284,7 +321,7 @@ h2 {
   .navmenu a,
   .navmenu a:focus {
     color: var(--nav-color);
-    font-size: 16px;
+    font-size: 17px;
     padding: 0 2px;
     font-family: var(--nav-font);
     font-weight: 500;
@@ -763,10 +800,15 @@ h2 {
   inset: 0;
 }
 
+.header .navbar-brand,
+.header .sitename,
 .page-title h1 {
   font-family: 'Trajan', serif;
-  font-size: clamp(26px, 4vw, 36px);
   font-weight: 400;
+}
+
+.page-title h1 {
+  font-size: clamp(26px, 4vw, 36px);
   text-transform: uppercase;
 }
 

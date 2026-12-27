@@ -5,6 +5,7 @@
     <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
       <div class="navbar-brand">
         <h3 class="sitename">Мироносицкий</h3><span>монастырь</span>
+        <img class="header-mark" src="assets/img/logo-header.png" width="44" height="44" alt="">
       </div>
 
       <nav id="navmenu" class="navmenu" aria-label="Основное меню">
