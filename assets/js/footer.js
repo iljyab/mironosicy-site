@@ -56,8 +56,8 @@
              target="_blank" rel="noopener">Telegram</a>,
           <a href="https://max.ru/u/f9LHodD0cOIreZOwNNJaAwDJfk2YiznQO9MQBZ4guAdvlMAUrAGXC0L0E_s"
              target="_blank" rel="noopener">Max</a>
-          <h6 class="mt-3 mb-0">
-            Портал <a href="https://russianold.ru/">Российские древности</a>
+             <br><br> 
+           <p> При содействии портала <a href="https://russianold.ru/">Российские древности</a></p>
           </h6>
         </div>
 
