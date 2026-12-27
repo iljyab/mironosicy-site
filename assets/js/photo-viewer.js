@@ -1,10 +1,10 @@
 (() => {
-  const story = document.querySelector('.excursion-story');
+  const gallery = document.querySelector('[data-photo-viewer]');
   const dialog = document.querySelector('.excursion-image-dialog');
   const image = dialog.querySelector('img');
 
-  story.addEventListener('click', (event) => {
-    const link = event.target.closest('.excursion-photos a');
+  gallery.addEventListener('click', (event) => {
+    const link = event.target.closest('.excursion-photos a, .gallery-photos a');
     if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || !dialog.showModal) return;
 
     event.preventDefault();

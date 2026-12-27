@@ -27,6 +27,7 @@
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css?v=40" rel="stylesheet">
+  <link href="assets/css/gallery.css?v=2" rel="stylesheet">
 
   <!-- =======================================================
   * Template Name: UpConstruction
@@ -40,7 +41,7 @@
 <body class="about-page">
 
   <header id="header"></header>
-  <script src="assets/js/navmenu.js?v=6"></script>
+  <script src="assets/js/navmenu.js?v=7"></script>
 
   <main class="main">
 
@@ -57,9 +58,24 @@
       </div>
     </div><!-- End Page Title -->
 
-    <section class="section" aria-label="Содержание раздела">
-      <div class="container text-center">
-        <p class="mb-0">Раздел находится в разработке</p>
+    <section class="section" aria-label="Фотоальбомы">
+      <div class="container">
+        <div class="row g-4 justify-content-center" id="gallery-albums">
+          <div class="col-md-6 col-lg-4">
+            <article class="album-card">
+              <img class="album-cover" src="Galleries/1/cover.webp" width="750" height="500" alt="">
+              <button class="album-toggle" type="button" aria-expanded="false" aria-controls="album-1-caption"
+                      aria-label="Летние виды монастыря"></button>
+              <div class="album-caption" id="album-1-caption">
+                <h2>Летние виды монастыря</h2>
+                <p><em>Алексей Паевский</em></p>
+                <a class="album-link" href="Galleries/1/gallery1.html" aria-label="Открыть альбом «Летние виды монастыря»">
+                  <span>Открыть</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -86,6 +102,7 @@
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/gallery.js"></script>
 
 </body>
 

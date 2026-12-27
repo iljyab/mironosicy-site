@@ -16,6 +16,7 @@
             <ul>
               <li><a href="priests.html">Священноначалие и духовенство</a></li>
               <li><a href="excursion.html">Краткая экскурсия</a></li>
+              <li><a href="gallery.html">Фотогалерея</a></li>
               <li><a href="documents.html">Документы</a></li>
             </ul>
           </li>
