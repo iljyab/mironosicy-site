@@ -946,12 +946,14 @@ h2.excursion-heading {
   .hero-nav .hero-nav-link {
     display: inline-block;
     padding: 6px 15px;
-    color: #e8c77a;
+    color: #ffda7e;
+    font-size: 1.125rem;
+    text-shadow: 0 1px 3px rgb(0 0 0 / 75%);
   }
 
   .hero-nav .hero-nav-link:hover,
   .hero-nav .hero-nav-link:focus-visible {
-    color: #ffe5a3;
+    color: #fff0bf;
   }
 }
 
@@ -1391,7 +1393,7 @@ h2.excursion-heading {
 
 .features .nav-link {
   color: var(--heading-color);
-  padding: 15px 0;
+  padding: 15px 0 7px;
   transition: 0.3s;
   border-radius: 0;
   display: flex;
@@ -1400,7 +1402,7 @@ h2.excursion-heading {
   cursor: pointer;
   height: 100%;
   border: 0;
-  border-bottom: 4px solid color-mix(in srgb, var(--default-color), transparent 90%);
+  border-bottom: 2px solid color-mix(in srgb, var(--default-color), transparent 90%);
 }
 
 .features .nav-link i {
@@ -1410,7 +1412,7 @@ h2.excursion-heading {
 
 .tab-label {
   font-family: var(--default-font);
-  font-size: clamp(1rem, 3.8vw, 1.125rem);
+  font-size: 1rem;
   font-weight: 600;
 }
 
@@ -2790,7 +2792,6 @@ h2.excursion-heading {
 .contact .info-item p {
   padding: 0;
   margin-bottom: 0;
-  font-size: 14px;
 }
 
 .contact .php-email-form {
@@ -3256,7 +3257,6 @@ a {
 
   .contact .info-item.contact-social > p {
     text-align: center;
-    font-size: 15px;
   }
 }
 
