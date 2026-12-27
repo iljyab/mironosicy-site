@@ -288,6 +288,15 @@ h2 {
 --------------------------------------------------------------*/
 /* Desktop Navigation */
 @media (min-width: 1200px) {
+  body:not(.index-page) .header .navmenu {
+    --nav-color: rgb(255 255 255 / 68%);
+  }
+
+  body.scrolled:not(.index-page) .header .navmenu {
+    --nav-color: #505050;
+    --nav-hover-color: #505050;
+  }
+
   body:not(.scrolled) .header .navmenu {
     --nav-dropdown-background-color: #212529;
     --nav-dropdown-color: #ffffff;
@@ -484,11 +493,6 @@ h2 {
     justify-content: center;
     border-radius: 50%;
     transition: 0.3s;
-    background-color: color-mix(in srgb, var(--accent-color), transparent 90%);
-  }
-
-  .navmenu a i:hover,
-  .navmenu a:focus i:hover {
     background-color: var(--accent-color);
     color: var(--contrast-color);
   }
@@ -500,8 +504,6 @@ h2 {
   }
 
   .navmenu .dropdown-open i {
-    background-color: var(--accent-color);
-    color: var(--contrast-color);
     transform: rotate(180deg);
   }
 
@@ -930,6 +932,7 @@ h2.excursion-heading {
 }
 
 .hero .info h3 {
+  font-size: clamp(1.125rem, calc(0.65rem + 1.6vw), 1.625rem);
   font-weight: 400;
 }
 
@@ -939,15 +942,21 @@ h2.excursion-heading {
 
 @media (width < 1200px) {
   .index-page:not(.scrolled):not(.mobile-nav-active) .hero-nav {
-    display: block;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 8px;
+    width: min(22rem, calc(100vw - 1rem));
     margin-top: 20px;
+    position: relative;
+    left: 50%;
+    translate: -50% 0;
   }
 
   .hero-nav .hero-nav-link {
-    display: inline-block;
-    padding: 6px 15px;
-    color: #ffda7e;
-    font-size: 1.125rem;
+    padding: 6px 4px;
+    overflow-wrap: anywhere;
+    color: #ffcf66;
+    font-size: 1.1875rem;
     text-shadow: 0 1px 3px rgb(0 0 0 / 75%);
   }
 
@@ -3319,6 +3328,13 @@ a {
   margin: 0 0 1.5rem;
   border-bottom: 1px solid #e0d9d0;
   list-style: none;
+}
+
+@media (width < 1200px) {
+  .excursion-contents ul {
+    justify-content: center;
+    text-align: center;
+  }
 }
 
 .excursion-contents a {

@@ -25,7 +25,7 @@
             село Ежово, ул. Комсомольская, д. 2
           </p>
           <p class="mt-3">
-            <strong>Тел:</strong>
+            <strong>Тел.:</strong>
             +7 (937) 934-73-31<br>
             <strong>Email:</strong>
             <a href="mailto:mir.mon94@mail.ru">

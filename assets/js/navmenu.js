@@ -12,7 +12,7 @@
         <ul>
           <li><a href="index.html#hero">Главная</a></li>
           <li class="dropdown">
-            <a href="index.html#about"><span>О Монастыре</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <a href="index.html#about"><span>О монастыре</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
             <ul>
               <li><a href="priests.html">Священноначалие и духовенство</a></li>
               <li><a href="excursion.html">Краткая экскурсия</a></li>
