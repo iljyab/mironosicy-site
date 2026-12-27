@@ -284,7 +284,7 @@ h2 {
   .navmenu a,
   .navmenu a:focus {
     color: var(--nav-color);
-    font-size: 14px;
+    font-size: 16px;
     padding: 0 2px;
     font-family: var(--nav-font);
     font-weight: 500;
@@ -528,7 +528,7 @@ h2 {
 .footer {
   color: #d3d3d3;
   background-color: var(--background-color);
-  background: url("../img/footer-bg.jpg") top center no-repeat;
+  background: url("../img/footer-bg.webp") center bottom no-repeat;
   background-size: cover;
   font-size: 14px;
   position: relative;
@@ -549,7 +549,7 @@ h2 {
 
 .footer:before {
   content: "";
-  background: color-mix(in srgb, var(--background-color), transparent 20%);
+  background: color-mix(in srgb, var(--background-color), transparent 60%);
   position: absolute;
   inset: 0;
 }
@@ -749,7 +749,7 @@ h2 {
   color: var(--default-color);
   background-color: var(--background-color);
   background-size: cover;
-  background-position: center;
+  background-position: center bottom;
   background-repeat: no-repeat;
   padding: 160px 0 60px 0;
   text-align: center;
@@ -758,14 +758,22 @@ h2 {
 
 .page-title:before {
   content: "";
-  background-color: color-mix(in srgb, var(--background-color), transparent 40%);
+  background-color: color-mix(in srgb, var(--background-color), transparent 60%);
   position: absolute;
   inset: 0;
 }
 
 .page-title h1 {
+  font-family: 'Trajan', serif;
   font-size: clamp(26px, 4vw, 36px);
-  font-weight: 500;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+@media (min-width: 992px) {
+  .page-title h1 {
+    font-size: clamp(40px, 4vw, 48px);
+  }
 }
 
 .page-title .breadcrumbs ol {
@@ -823,6 +831,19 @@ section,
   font-weight: 700;
 }
 
+h2.section-heading,
+.excursion-heading {
+  font-family: 'Angst', serif;
+  font-size: clamp(32px, 4vw, 44px);
+  font-weight: 400;
+}
+
+.section-heading.clergy-heading,
+h2.excursion-heading {
+  font-size: clamp(30px, 3.6vw, 40px);
+  color: #806344;
+}
+
 .section-title p {
   margin-bottom: 0;
 }
@@ -855,8 +876,19 @@ section,
   }
 }
 
+.hero .info h1,
+.hero .info h3 {
+  font-family: 'Trajan', serif;
+}
+
 .hero .info h1 {
   font-size: clamp(1.5rem, calc(0.75rem + 4vw), 5rem);
+  font-weight: 400;
+  -webkit-text-stroke: 0.35px currentColor;
+}
+
+.hero .info h3 {
+  font-weight: 400;
 }
 
 .hero-nav {
@@ -937,7 +969,7 @@ section,
 
 .hero .carousel-item::before {
   content: "";
-  background-color: color-mix(in srgb, var(--background-color), transparent 30%);
+  background-color: color-mix(in srgb, var(--background-color), transparent 60%);
   position: absolute;
   inset: 0;
   z-index: 2;
@@ -1313,10 +1345,6 @@ section,
   .features .home-tabs .nav-link {
     padding-inline: 8px;
   }
-
-  .features .home-tabs .nav-link h4 {
-    font-size: clamp(1rem, 3.8vw, 1.125rem);
-  }
 }
 
 .features .nav-link {
@@ -1338,16 +1366,18 @@ section,
   font-size: 48px;
 }
 
-.features .nav-link h4 {
-  font-size: 18px;
+.tab-label {
+  font-family: var(--default-font);
+  font-size: clamp(1rem, 3.8vw, 1.125rem);
   font-weight: 600;
-  margin: 0;
 }
 
-@media (max-width: 575px) {
-  .features .nav-link h4 {
-    font-size: 16px;
-  }
+.contacts-tabs > .nav-item:not(:first-child) {
+  flex: 0 0 7.5rem;
+}
+
+.treby-tabs > .nav-item {
+  flex: 0 0 min(10rem, calc((100% - 1.5rem) / 2));
 }
 
 .features .nav-link:hover {
@@ -2694,28 +2724,18 @@ section,
 # Contact Section
 --------------------------------------------------------------*/
 .contact .info-item > i {
-  width: 60px;
-  height: 60px;
-  flex: 0 0 60px;
-  border-radius: 50%;
-  box-sizing: border-box;
-  color: #806344 !important;
-  border-color: #806344 !important;
-}
-
-.contact .info-item i {
-  font-size: 20px;
-  color: var(--accent-color);
-  width: 56px;
-  height: 56px;
-  font-size: 24px;
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+  font-size: 16px;
   display: flex;
   justify-content: center;
   align-items: center;
-  border-radius: 4px;
-  transition: all 0.3s ease-in-out;
+  border: 2px dotted #806344;
   border-radius: 50%;
-  border: 2px dotted color-mix(in srgb, var(--accent-color), transparent 40%);
+  box-sizing: border-box;
+  color: #806344;
+  transition: all 0.3s ease-in-out;
 }
 
 .contact .info-item h3 {
@@ -3039,6 +3059,13 @@ section,
   font-weight: 400;
   font-display: swap;
 }
+
+@font-face {
+  font-family: 'Trajan';
+  src: url('../fonts/Trajan.ttf') format('truetype');
+  font-weight: 400;
+  font-display: swap;
+}
 /* Карточка расписания */
 .services .service-item.schedule-card {
   display: block;
@@ -3053,7 +3080,7 @@ section,
 /* День недели */
 .service-item.schedule-card .schedule-day {
   display: block;
-  font-family: 'Angst', serif;
+  font-family: 'Trajan', serif;
   font-size: 24px;
   font-weight: 400;
   line-height: 1.1;
@@ -3160,14 +3187,6 @@ section,
   padding-right: 20px;
 }
 
-.contact .info-item > i {
-  width: 60px;
-  height: 60px;
-  flex: 0 0 60px;
-  border-radius: 50%;
-  box-sizing: border-box;
-}
-
 .contact .info-item > p {
   min-width: 0;
   overflow-wrap: anywhere;
@@ -3224,7 +3243,8 @@ a {
 
 .ornament-divider-hero::before,
 .ornament-divider-hero::after {
-  width: 80px;
+  width: clamp(95px, 18vw, 140px);
+  height: 2px;
 }
 
 .ornament-divider-big {  
@@ -3251,10 +3271,7 @@ a {
 }
 
 .excursion-contents a {
-  color: #806344;
   font-weight: 600;
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
 }
 
 .excursion-story {
@@ -3285,9 +3302,6 @@ a {
   padding-top: 2rem;
   scroll-margin-top: 92px;
   text-align: center;
-  color: #806344;
-  font-size: clamp(1.3rem, 2.6vw, 1.75rem);
-  font-weight: 700;
 }
 
 .excursion-photos {

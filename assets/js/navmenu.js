@@ -11,7 +11,7 @@
         <ul>
           <li><a href="index.html#hero">Главная</a></li>
           <li class="dropdown">
-            <a href="index.html#constructions"><span>О Монастыре</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <a href="index.html#about"><span>О Монастыре</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
             <ul>
               <li><a href="priests.html">Священноначалие и духовенство</a></li>
               <li><a href="excursion.html">Краткая экскурсия</a></li>
@@ -19,6 +19,7 @@
             </ul>
           </li>
           <li><a href="index.html#services">Богослужения</a></li>
+          <li><a href="treby.html">Заказ треб</a></li>
           <li><a href="index.html#contacts">Контакты</a></li>
         </ul>
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>

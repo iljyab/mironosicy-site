@@ -27,7 +27,7 @@
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
 
   <!-- Main CSS File -->
-  <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/main.css?v=19" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:wght@400&display=swap" rel="stylesheet">
 
 </head>
@@ -35,7 +35,7 @@
 <body class="index-page">
 
   <header id="header"></header>
-  <script src="assets/js/navmenu.js"></script>
+  <script src="assets/js/navmenu.js?v=2"></script>
 
   <main class="main">
 
@@ -79,11 +79,11 @@
    
 
     <!-- О монастыре -->
-    <section id="constructions" class="constructions section">
+    <section id="about" class="constructions section">
 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
-        <h2>О Монастыре</h2>        
+        <h2 class="section-heading">О Монастыре</h2>        
       </div><!-- End Section Title -->
 
       <div class="container">
@@ -94,7 +94,7 @@
             <div class="card-item position-relative">
               <div class="row">
                 <div class="col-xl-5">
-                  <div class="card-bg"><img src="assets/img/about-pr	.jpg" alt=""></div>
+                  <div class="card-bg"><img src="assets/img/about-pr.webp" alt=""></div>
                 </div>
                 <div class="col-xl-7 d-flex align-items-center">
                   <div class="card-body">
@@ -111,7 +111,7 @@
             <div class="card-item">
               <div class="row">
                 <div class="col-xl-5">
-                  <div class="card-bg"><img src="assets/img/about-let.jpg" alt=""></div>
+                  <div class="card-bg"><img src="assets/img/about-let.webp" alt=""></div>
                 </div>
                 <div class="col-xl-7 d-flex align-items-center">
                   <div class="card-body">
@@ -127,7 +127,7 @@
             <div class="card-item">
               <div class="row">
                 <div class="col-xl-5">
-                  <div class="card-bg"><img src="assets/img/about-sv.jpg" alt=""></div>
+                  <div class="card-bg"><img src="assets/img/about-sv.webp" alt=""></div>
                 </div>
                 <div class="col-xl-7 d-flex align-items-center">
                   <div class="card-body">
@@ -144,7 +144,7 @@
             <div class="card-item">
               <div class="row">
                 <div class="col-xl-5">
-                  <div class="card-bg"><img src="assets/img/about-photo.jpg" alt=""></div>
+                  <div class="card-bg"><img src="assets/img/about-photo.webp" alt=""></div>
                 </div>
                 <div class="col-xl-7 d-flex align-items-center">
                   <div class="card-body">
@@ -160,7 +160,7 @@
             <div class="card-item">
               <div class="row">
                 <div class="col-xl-5">
-                  <div class="card-bg"><img src="assets/img/about-ustav.png" alt=""></div>
+                  <div class="card-bg"><img src="assets/img/about-ustav.webp" alt=""></div>
                 </div>
                 <div class="col-xl-7 d-flex align-items-center">
                   <div class="card-body">
@@ -184,7 +184,7 @@
       <!-- Section Title -->
 <div class="container section-title pb-3" data-aos="fade-up">
 
-  <h2>Расписание богослужений</h2>
+  <h2 class="section-heading">Расписание богослужений</h2>
 
   <p>Монастырь открыт <span class="highlight">ежедневно с 8:00 до 17:00.</span></p>
 
@@ -214,7 +214,7 @@
          aria-controls="schedule-tab-1"
          aria-selected="true"
          role="tab">
-        <h4>Расписание</h4>
+        <span class="tab-label">Расписание</span>
       </a>
     </li>
 
@@ -226,7 +226,7 @@
          aria-controls="schedule-tab-2"
          aria-selected="false"
          role="tab">
-        <h4>Престольные праздники</h4>
+        <span class="tab-label">Престольные праздники</span>
       </a>
     </li>
 
@@ -464,24 +464,32 @@
 
       <div class="container">
 
-        <ul class="nav nav-tabs row g-2 d-flex home-tabs" data-aos="fade-up" data-aos-delay="100" role="tablist">
+        <ul class="nav nav-tabs row-gap-2 column-gap-4 home-tabs contacts-tabs" data-aos="fade-up" data-aos-delay="100" role="tablist">
 
-          <li class="nav-item col-3" role="presentation">
+          <li class="nav-item flex-grow-0" role="presentation">
             <a class="nav-link active show" data-bs-toggle="tab" data-bs-target="#features-tab-1" aria-selected="true" role="tab">
-              <h4>Контактная информация</h4>
+              <span class="tab-label">Контактная информация</span>
             </a>
           </li><!-- End tab nav item -->
 
-          <li class="nav-item col-3" role="presentation">
+          <li class="nav-item flex-grow-0" role="presentation">
             <a class="nav-link" data-bs-toggle="tab" data-bs-target="#features-tab-2" aria-selected="false" tabindex="-1" role="tab">
-              <h4>Паломникам</h4>
+              <span class="tab-label">Паломникам</span>
             </a><!-- End tab nav item -->
           </li>
 
-            <li class="nav-item col-3" role="presentation">
+            <li class="nav-item flex-grow-0" role="presentation">
             <a class="nav-link" data-bs-toggle="tab" data-bs-target="#features-tab-3" aria-selected="false" tabindex="-1" role="tab">
-              <h4>Реквизиты</h4>
+              <span class="tab-label">Реквизиты</span>
             </a><!-- End tab nav item -->
+          </li>
+
+          <li class="nav-item flex-grow-0" role="presentation">
+            <button type="button" class="nav-link w-100" id="contacts-treby-tab"
+                    data-bs-toggle="tab" data-bs-target="#contacts-treby-panel" role="tab"
+                    aria-controls="contacts-treby-panel" aria-selected="false" tabindex="-1">
+              <span class="tab-label">Заказ треб</span>
+            </button>
           </li>
         </ul>
 
@@ -578,22 +586,33 @@
  
   </div><!-- End tab content item -->
 
- <div class="tab-pane fade" id="features-tab-3" role="tabpanel">
-  
-  <p class="fw-bold">Реквизиты для пожертвований:</p>
+          <div class="tab-pane fade" id="features-tab-3" role="tabpanel">
+            <p class="fw-bold">Реквизиты для пожертвований:</p>
+            <dl class="row mb-0">
+              <dt class="col-sm-4 col-lg-3 highlight">Полное наименование</dt>
+              <dd class="col-sm-8 col-lg-9">Религиозная организация «Мироносицкий женский монастырь Йошкар-Олинской и Марийской епархии Русской Православной Церкви (Московский Патриархат)»</dd>
+              <dt class="col-sm-4 col-lg-3 highlight">ИНН</dt>
+              <dd class="col-sm-8 col-lg-9">1207005293</dd>
+              <dt class="col-sm-4 col-lg-3 highlight">КПП</dt>
+              <dd class="col-sm-8 col-lg-9">120701001</dd>
+              <dt class="col-sm-4 col-lg-3 highlight">ОГРН</dt>
+              <dd class="col-sm-8 col-lg-9">1021200001305</dd>
+              <dt class="col-sm-4 col-lg-3 highlight">ОКПО</dt>
+              <dd class="col-sm-8 col-lg-9">48304353</dd>
+              <dt class="col-sm-4 col-lg-3 highlight">Расчётный счёт</dt>
+              <dd class="col-sm-8 col-lg-9">40703810307240004456</dd>
+              <dt class="col-sm-4 col-lg-3 highlight">Банк</dt>
+              <dd class="col-sm-8 col-lg-9">Филиал Банка ВТБ (ПАО) в г. Нижнем Новгороде</dd>
+              <dt class="col-sm-4 col-lg-3 highlight">БИК</dt>
+              <dd class="col-sm-8 col-lg-9">042202837</dd>
+              <dt class="col-sm-4 col-lg-3 highlight">Корреспондентский счёт</dt>
+              <dd class="col-sm-8 col-lg-9 mb-0">30101810200000000837</dd>
+            </dl>
+          </div><!-- End tab content item -->
 
-
-<p><span class="highlight fst-italic">Полное наименование:</span> Религиозная организация «Мироносицкий женский монастырь Йошкар-Олинской и Марийской епархии Русской Православной Церкви (Московский Патриархат)»</p>
-<p><span class="highlight fst-italic">ИНН:</span> 1207005293</p>
-<p><span class="highlight fst-italic">КПП:</span> 120701001</p>
-<p><span class="highlight fst-italic">ОГРН:</span> 1021200001305</p>
-<p><span class="highlight fst-italic">ОКПО:</span> 48304353</p>
-<p><span class="highlight fst-italic">Расчётный счёт:</span> 40703810307240004456</p>
-<p><span class="highlight fst-italic">Банк:</span> Филиал Банка ВТБ (ПАО) в г. Нижнем Новгороде</p>
-<p><span class="highlight fst-italic">БИК:</span> 042202837</p>
-<p><span class="highlight fst-italic">Корреспондентский счёт:</span> 30101810200000000837</p>
-
-</div><!-- End tab content item -->
+          <div class="tab-pane fade" id="contacts-treby-panel" role="tabpanel" aria-labelledby="contacts-treby-tab">
+            <a href="treby.html">Перейдите в раздел «Заказ треб»</a>
+          </div>
         </div><!-- End tab content -->
       </div><!-- End container -->
 
