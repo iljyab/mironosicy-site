@@ -1011,7 +1011,7 @@ h2.excursion-heading {
 
 .hero .carousel-item::before {
   content: "";
-  background-color: color-mix(in srgb, var(--background-color), transparent 60%);
+  background-color: color-mix(in srgb, var(--background-color), transparent 53%);
   position: absolute;
   inset: 0;
   z-index: 2;
@@ -3216,6 +3216,15 @@ h2.excursion-heading {
   flex: 0 0 160px;
   padding-right: 15px;
   white-space: nowrap;
+}
+
+@media (max-width: 575px) {
+  #schedule-tab-2 .schedule-time {
+    width: auto;
+    min-width: max-content;
+    flex-basis: 120px;
+    padding-inline: 3px;
+  }
 }
 
 .schedule-entry.highlight .schedule-time,
