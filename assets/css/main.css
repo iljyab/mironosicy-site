@@ -3258,11 +3258,22 @@ a {
 }
 
 .excursion-story {
-  display: flow-root;
   line-height: 1.7;
 }
 
-.excursion-story > p {
+.excursion-chapter {
+  position: relative;
+  display: flow-root;
+}
+
+.excursion-chapter-trigger {
+  position: absolute;
+  /* Wait for the midpoint and for the next chapter to approach the viewport. */
+  top: max(50%, calc(100% - 100dvh + 3rem));
+  left: 0;
+}
+
+.excursion-chapter > p {
   margin: 1rem 0 0;
   text-align: justify;
   hyphens: auto;
@@ -3290,6 +3301,11 @@ a {
   min-width: 0;
   margin: 0;
   text-align: center;
+}
+
+.excursion-photos .excursion-photo-compact {
+  width: min(100%, 22.67rem, 63vw);
+  margin-inline: auto;
 }
 
 .excursion-photos a {
@@ -3347,12 +3363,6 @@ a {
 @media (min-width: 768px) {
   .excursion-photos {
     width: 52%;
-  }
-
-  .excursion-photos-group {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    width: 64%;
-    max-width: 52rem;
   }
 }
 

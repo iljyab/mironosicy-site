@@ -11,11 +11,11 @@
               Мироносицкий женский монастырь
             </span>
           </div>
-          <h5>
+          <h6>
             <a href="https://www.mari-eparhia.ru">
               Йошкар-Олинская епархия
             </a>
-          </h5>
+          </h6>
         </div>
 
         <!-- Адрес и контакты -->
@@ -56,6 +56,9 @@
              target="_blank" rel="noopener">Telegram</a>,
           <a href="https://max.ru/u/f9LHodD0cOIreZOwNNJaAwDJfk2YiznQO9MQBZ4guAdvlMAUrAGXC0L0E_s"
              target="_blank" rel="noopener">Max</a>
+          <h6 class="mt-3 mb-0">
+            Портал <a href="https://russianold.ru/">Российские древности</a>
+          </h6>
         </div>
 
       </div>
