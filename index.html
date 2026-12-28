@@ -28,7 +28,7 @@
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
 
   <!-- Main CSS File -->
-  <link href="assets/css/main.css?v=40" rel="stylesheet">
+  <link href="assets/css/main.css?v=44" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:wght@400&display=swap" rel="stylesheet">
 
 </head>
@@ -250,50 +250,7 @@
          aria-labelledby="schedule-tab"
          role="tabpanel">
 
-      <div class="row gy-4">
-
-        <!-- Пятница -->
-        <div class="col-12" data-aos="fade-up" data-aos-delay="100">
-          <div class="service-item schedule-card position-relative">
-
-            <h3 class="schedule-day">Будние дни</h3>
-
-            <div class="schedule-entry">
-              <time class="schedule-time" datetime="05:20">05:20</time>
-              <div class="schedule-title">
-                Полунощница, акафист, часы, обедница
-              </div>
-            </div>
-
-          </div>
-        </div><!-- End Service Item -->
-
-        <!-- Великие и двунадесятые праздники -->
-        <div class="col-12" data-aos="fade-up" data-aos-delay="100">
-          <div class="service-item schedule-card position-relative">
-
-            <h3 class="schedule-day">
-              Суббота, воскресенье и праздничные дни
-            </h3>
-
-            <div class="schedule-entry">
-              <time class="schedule-time" datetime="17:00">17:00</time>
-              <div class="schedule-title">
-                Накануне - вечернее богосужение
-              </div>
-            </div>
-
-            <div class="schedule-entry">
-              <time class="schedule-time" datetime="08:00">08:00</time>
-              <div class="schedule-title">
-                Литургия
-              </div>
-            </div>
-
-          </div>
-        </div><!-- End Service Item -->
-
-      </div>
+      <div data-service-schedule data-schedule-animate></div>
 
     </div><!-- End Tab 1 -->
 
@@ -593,6 +550,7 @@
   <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
 
   <!-- Main JS File -->
+  <script src="assets/js/service-schedule.js"></script>
   <script src="assets/js/main.js"></script>
 
 </body>

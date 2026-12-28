@@ -14,7 +14,7 @@
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/css/main.css?v=40" rel="stylesheet">
+  <link href="assets/css/main.css?v=44" rel="stylesheet">
 </head>
 
 <body>
@@ -64,8 +64,13 @@
         <div class="tab-content">
           <div class="tab-pane show active" id="note-panel" role="tabpanel" aria-labelledby="note-tab" tabindex="0">
             <p>Указаны рекомендуемые суммы пожертвования.</p>
-            <p>Для подачи требы напишите на почту монастыря <a href="mailto:mir.mon94@mail.ru">mir.mon94@mail.ru</a> название требы и имена и сделайте перевод пожертвования по реквизитам.</p>
-            <p>Вы также можете заказать требы в <a href="#shop-hours-tab">лавке монастыря</a>.</p>
+            <p class="mb-1">Для подачи требы напишите на почту монастыря <a href="mailto:mir.mon94@mail.ru">mir.mon94@mail.ru</a> название требы и имена и сделайте перевод пожертвования по реквизитам.
+            <br><br>Требы также принимаются:</p>
+            <ul class="list-unstyled ps-3">
+              <li class="diamond-marker pt-0">в <a href="#shop-hours-tab">лавке монастыря</a></li>
+              <li class="diamond-marker pt-1">в храме Рождества Пресвятой Богородицы, с. Семеновка</li>
+              <li class="diamond-marker pt-1">в Православном Центре г. Йошкар-Ола (ул. Вознесенская, д.81) по четвергам</li>
+            </ul>
             <table class="table table-striped align-top mb-4" style="--bs-table-striped-bg: #fbfaf8;">            
               <tbody>
                 <tr>
@@ -208,7 +213,8 @@
             </table>          
           </div>
           <div class="tab-pane" id="shop-hours-panel" role="tabpanel" aria-labelledby="shop-hours-tab" tabindex="0">
-            <p>Лавка открыта в храме во время богослужений (см. <a href="index.html#services">расписание богослужений</a>).</p>
+            <p>Лавка открыта в храме во время богослужений:</p>
+            <div class="services mb-3" data-service-schedule></div>
             <p>Вне богослужений с <span class="highlight">9:00 до 15:00</span> лавка работает в жёлтом здании с вывеской «Церковная лавка» рядом со входом в монастырь.</p>
           </div>
           <div class="tab-pane" id="transfer-panel" role="tabpanel" aria-labelledby="transfer-tab" tabindex="0">
@@ -250,6 +256,7 @@
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
   <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/js/service-schedule.js"></script>
   <script src="assets/js/main.js"></script>
   <script>
     document.querySelectorAll('a[href="#shop-hours-tab"]').forEach((link) => {

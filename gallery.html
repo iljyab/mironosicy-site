@@ -26,8 +26,8 @@
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
 
   <!-- Main CSS File -->
-  <link href="assets/css/main.css?v=40" rel="stylesheet">
-  <link href="assets/css/gallery.css?v=2" rel="stylesheet">
+  <link href="assets/css/main.css?v=44" rel="stylesheet">
+  <link href="assets/css/gallery.css?v=9" rel="stylesheet">
 
   <!-- =======================================================
   * Template Name: UpConstruction
@@ -49,12 +49,6 @@
     <div class="page-title dark-background" style="background-image: url(assets/img/page-title-bg.webp);">
       <div class="container position-relative">
         <h1>Фотогалерея</h1>
-        <nav class="breadcrumbs">
-          <ol>
-            <li><a href="index.html#about">О монастыре</a></li>
-            <li class="current" aria-current="page">Фотогалерея</li>
-          </ol>
-        </nav>
       </div>
     </div><!-- End Page Title -->
 
@@ -62,17 +56,14 @@
       <div class="container">
         <div class="row g-4 justify-content-center" id="gallery-albums">
           <div class="col-md-6 col-lg-4">
-            <article class="album-card">
-              <img class="album-cover" src="Galleries/1/cover.webp" width="750" height="500" alt="">
-              <button class="album-toggle" type="button" aria-expanded="false" aria-controls="album-1-caption"
-                      aria-label="Летние виды монастыря"></button>
-              <div class="album-caption" id="album-1-caption">
-                <h2>Летние виды монастыря</h2>
-                <p><em>Алексей Паевский</em></p>
-                <a class="album-link" href="Galleries/1/gallery1.html" aria-label="Открыть альбом «Летние виды монастыря»">
-                  <span>Открыть</span>
-                </a>
-              </div>
+            <article class="album-card" data-aos="fade-up" data-aos-delay="400">
+              <a class="album-link" href="Galleries/1/gallery1.html" aria-labelledby="album-1-title">
+                <img class="album-cover" src="Galleries/1/cover.webp" width="750" height="500" alt="">
+                <div class="album-caption">
+                  <h2 id="album-1-title">Летние виды монастыря</h2>
+                  <p><em>Автор: Алексей Паевский</em></p>
+                </div>
+              </a>
             </article>
           </div>
         </div>
@@ -102,7 +93,6 @@
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
-  <script src="assets/js/gallery.js"></script>
 
 </body>
 

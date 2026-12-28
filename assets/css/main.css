@@ -610,7 +610,8 @@ h2 {
 .footer .footer-about .logo span {
   color: inherit;
   font-family: var(--heading-font);
-  font-size: 26px;
+  font-size: 18px;
+  line-height: 1.2;
   font-weight: 700;
   letter-spacing: 1px;
 }
@@ -618,6 +619,25 @@ h2 {
 .footer .footer-about p {
   font-size: 14px;
   font-family: var(--heading-font);
+}
+
+@media (max-width: 767.98px) {
+  .footer .footer-about .logo {
+    margin-bottom: 10px;
+  }
+
+  .footer .footer-about .logo span {
+    font-size: 16px;
+  }
+
+  .footer .footer-about h6 {
+    margin-bottom: 0;
+    font-size: 14px;
+  }
+
+  .footer .footer-about + div {
+    margin-top: 12px;
+  }
 }
 
 .footer .social-links a {
