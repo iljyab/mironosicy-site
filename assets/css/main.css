@@ -61,9 +61,17 @@
 # General Styling & Shared Classes
 --------------------------------------------------------------*/
 body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
   color: var(--default-color);
   background-color: var(--background-color);
   font-family: var(--default-font);
+}
+
+body > main {
+  flex: 1 0 auto;
 }
 
 a {
@@ -300,6 +308,10 @@ h2 {
   body:not(.scrolled) .header .navmenu {
     --nav-dropdown-background-color: #212529;
     --nav-dropdown-color: #ffffff;
+  }
+
+  body.index-page:not(.scrolled) .header .navmenu {
+    --nav-dropdown-background-color: rgba(68, 61, 58, 0.5);
   }
 
   .navmenu {
@@ -1447,6 +1459,25 @@ h2.excursion-heading {
 
 .contacts-tabs > .nav-item:not(:first-child) {
   flex: 0 0 7.5rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .treby-tabs,
+  .treby-tabs + .tab-content > .tab-pane.active,
+  .index-page .home-tabs.aos-animate + .tab-content > .tab-pane.active {
+    animation: tab-appear 400ms ease-out 200ms backwards;
+  }
+}
+
+@keyframes tab-appear {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .treby-tabs > .nav-item {
