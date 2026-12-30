@@ -36,7 +36,7 @@
 <body class="index-page">
 
   <header id="header"></header>
-  <script src="assets/js/navmenu.js?v=7"></script>
+  <script src="assets/js/navmenu.js?v=8"></script>
 
   <main class="main">
 
@@ -196,14 +196,7 @@
 
   <p>
     Храм открыт только во время богослужений.
-  </p>
-  <div class="ornament-divider" aria-hidden="true">◆</div>
-  <p>
-    Вне богослужений требы можно подать
-    <span class="highlight">в церковной лавке с 9:00 до 15:00</span><br>
-    <span class="smaller">После выхода из ворот поверните направо. Лавка находится в жёлтом здании с вывеской «Церковная лавка».</span>
-  </p>
-
+  </p>  
 </div><!-- End Section Title -->
 
 
@@ -239,6 +232,13 @@
       </a>
     </li>
 
+    <li class="nav-item col-3" role="presentation">
+      <button type="button" class="nav-link w-100" id="shop-hours-tab"
+              data-bs-toggle="tab" data-bs-target="#shop-hours-panel" role="tab"
+              aria-controls="shop-hours-panel" aria-selected="false" tabindex="-1">
+        <span class="tab-label">Подать записку</span>
+      </button>
+    </li>
   </ul><!-- End Tab Navigation -->
 
 
@@ -362,6 +362,16 @@
 
     </div><!-- End Tab 2 -->
 
+    <div class="tab-pane" id="shop-hours-panel" role="tabpanel" aria-labelledby="shop-hours-tab" tabindex="0">
+    <p>Требы принимаются: </p>
+     <ul class="list-unstyled ps-3">
+              <li class="diamond-marker pt-0">в храме во время богослужений</li>
+              <li class="diamond-marker pt-0">вне богослужений - в церковной лавке с 9:00 до 15:00 вне богослужений<br>
+    <span class="smaller">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Лавка находится в жёлтом здании с вывеской «Церковная лавка», рядом со входом в монастырь</span></li>
+              <li class="diamond-marker pt-1">в храме Рождества Пресвятой Богородицы, с. Семеновка</li>
+              <li class="diamond-marker pt-1">в Православном Центре г. Йошкар-Ола (ул. Вознесенская, д.81) по четвергам</li>
+            </ul>
+    
   </div><!-- End Tab Content -->
 
 </div><!-- End Container -->
@@ -392,14 +402,7 @@
               <span class="tab-label">Реквизиты</span>
             </a><!-- End tab nav item -->
           </li>
-
-          <li class="nav-item flex-grow-0" role="presentation">
-            <button type="button" class="nav-link w-100" id="contacts-treby-tab"
-                    data-bs-toggle="tab" data-bs-target="#contacts-treby-panel" role="tab"
-                    aria-controls="contacts-treby-panel" aria-selected="false" tabindex="-1">
-              <span class="tab-label">Заказ треб</span>
-            </button>
-          </li>
+      
         </ul>
 
         <div class="tab-content">
@@ -518,10 +521,7 @@
               <dd class="col-sm-8 col-lg-9 mb-0">30101810200000000837</dd>
             </dl>
           </div><!-- End tab content item -->
-
-          <div class="tab-pane" id="contacts-treby-panel" role="tabpanel" aria-labelledby="contacts-treby-tab">
-            <a href="treby.html">Перейдите в раздел «Заказ треб»</a>
-          </div>
+      
         </div><!-- End tab content -->
       </div><!-- End container -->
 
@@ -553,6 +553,12 @@
   <script src="assets/js/service-schedule.js"></script>
   <script src="assets/js/main.js"></script>
 
+  <script>
+    if (window.location.hash === "#shop-hours-tab") {
+      const tab = document.getElementById("shop-hours-tab");
+      bootstrap.Tab.getOrCreateInstance(tab).show();
+    }
+  </script>
 </body>
 
 </html>

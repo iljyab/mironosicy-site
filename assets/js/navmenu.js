@@ -21,7 +21,7 @@
             </ul>
           </li>
           <li><a href="index.html#services">Богослужения</a></li>
-          <li><a href="treby.html">Заказ треб</a></li>
+          <li><a href="donation.html">Пожертвование</a></li>
           <li><a href="index.html#contacts">Контакты</a></li>
         </ul>
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
